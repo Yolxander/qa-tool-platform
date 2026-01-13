@@ -1,0 +1,262 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - navigation [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e7]: MF
+          - generic [ref=e8]: MerjjFlow
+        - generic [ref=e9]:
+          - link "Home" [ref=e10] [cursor=pointer]:
+            - /url: /
+          - link "For Companies" [ref=e11] [cursor=pointer]:
+            - /url: /for-companies
+          - link "For Creators" [ref=e12] [cursor=pointer]:
+            - /url: /for-content-creators
+        - generic [ref=e13]:
+          - link "Sign in" [ref=e14] [cursor=pointer]:
+            - /url: /login
+          - link "Sign up" [ref=e15] [cursor=pointer]:
+            - /url: /register
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Create, Manage & Distribute Content Like Never Before" [level=1] [ref=e18]
+          - paragraph [ref=e19]: MerjjFlow is the ultimate content platform for companies to create and manage content for their employees, and for content creators to build and sell content to organizations. Streamline your workflow from ideation to distribution across multiple channels seamlessly.
+        - generic:
+          - generic [ref=e24]: 10K+ Content Creators
+          - generic [ref=e29]: Content Marketplace
+          - generic [ref=e34]: Multi-Format Support
+          - generic [ref=e39]: Smart Analytics
+        - img "Marketing interface showing content management dashboard with analytics and campaign tools" [ref=e42]
+        - generic [ref=e44]:
+          - button "For Companies" [ref=e45] [cursor=pointer]
+          - button "For Content Creators" [ref=e46] [cursor=pointer]
+    - generic [ref=e49]:
+      - heading "What MerjjFlow Offers" [level=3] [ref=e50]
+      - generic [ref=e52]:
+        - generic [ref=e53]: Employee Content Management
+        - generic [ref=e54]: •
+        - generic [ref=e55]: Content Creator Marketplace
+        - generic [ref=e56]: •
+        - generic [ref=e57]: Multi-Format Content Support
+        - generic [ref=e58]: •
+        - generic [ref=e59]: Team Collaboration Tools
+        - generic [ref=e60]: •
+        - generic [ref=e61]: Content Distribution System
+        - generic [ref=e62]: •
+        - generic [ref=e63]: Employee Engagement Tracking
+        - generic [ref=e64]: •
+        - generic [ref=e65]: Content Performance Analytics
+        - generic [ref=e66]: •
+        - generic [ref=e67]: Secure Content Storage
+        - generic [ref=e68]: •
+        - generic [ref=e69]: Employee Content Management
+        - generic [ref=e70]: •
+        - generic [ref=e71]: Content Creator Marketplace
+        - generic [ref=e72]: •
+        - generic [ref=e73]: Multi-Format Content Support
+        - generic [ref=e74]: •
+        - generic [ref=e75]: Team Collaboration Tools
+        - generic [ref=e76]: •
+        - generic [ref=e77]: Content Distribution System
+        - generic [ref=e78]: •
+        - generic [ref=e79]: Employee Engagement Tracking
+        - generic [ref=e80]: •
+        - generic [ref=e81]: Content Performance Analytics
+        - generic [ref=e82]: •
+        - generic [ref=e83]: Secure Content Storage
+        - generic [ref=e84]: •
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - generic [ref=e89]: Powerful Features
+          - heading "Everything companies and creators need to build and manage content effectively" [level=2] [ref=e91]:
+            - text: Everything companies and creators need
+            - text: to build and manage content effectively
+        - button "Explore Premium Access" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - img "HR Content Library Interface" [ref=e97]
+            - img [ref=e102]
+          - generic [ref=e106]:
+            - heading "Content Creation & Management" [level=3] [ref=e107]
+            - paragraph [ref=e108]: Create high-quality articles, videos, and audio content for your employees or clients. From ideation to final production, streamline your content creation process and manage everything in one place.
+        - generic [ref=e109]:
+          - generic [ref=e110]:
+            - img "HR Document Library Interface" [ref=e111]
+            - img [ref=e116]
+          - generic [ref=e121]:
+            - heading "Employee Content Distribution" [level=3] [ref=e122]
+            - paragraph [ref=e123]: Distribute content to your employees efficiently, track engagement, and ensure everyone has access to the training and information they need. Perfect for internal communications and learning.
+    - generic [ref=e125]:
+      - generic [ref=e126]:
+        - generic [ref=e127]: Use Cases
+        - heading "How companies and creators use MerjjFlow" [level=2] [ref=e129]:
+          - text: How companies and creators use
+          - generic [ref=e130]: MerjjFlow
+        - paragraph [ref=e131]: Real examples of how MerjjFlow transforms employee content management and creator monetization
+      - generic [ref=e132]:
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - img [ref=e139]
+            - generic [ref=e142]:
+              - heading "Employee Training" [level=3] [ref=e143]
+              - paragraph [ref=e144]: Internal content creation & distribution
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - heading "Use Case" [level=4] [ref=e147]: Use Case
+              - paragraph [ref=e149]: Creating and distributing training content to their 500+ employees across multiple departments
+            - generic [ref=e150]:
+              - heading "Result" [level=4] [ref=e151]: Result
+              - paragraph [ref=e153]: 80% employee engagement with training content and 50% reduction in onboarding time
+        - generic [ref=e157]:
+          - generic [ref=e158]:
+            - img [ref=e160]
+            - generic [ref=e163]:
+              - heading "Content Marketplace" [level=3] [ref=e164]
+              - paragraph [ref=e165]: Selling content to companies
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - heading "Use Case" [level=4] [ref=e168]: Use Case
+              - paragraph [ref=e170]: Creating and selling leadership training content to multiple companies through the marketplace
+            - generic [ref=e171]:
+              - heading "Result" [level=4] [ref=e172]: Result
+              - paragraph [ref=e174]: Generated $50K+ in revenue selling content to 25+ companies and built a recurring income stream
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - img [ref=e181]
+            - generic [ref=e185]:
+              - heading "Content Purchasing" [level=3] [ref=e186]
+              - paragraph [ref=e187]: Buying content from creators
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - heading "Use Case" [level=4] [ref=e190]: Use Case
+              - paragraph [ref=e192]: Purchasing professional training content from creators to supplement their internal programs
+            - generic [ref=e193]:
+              - heading "Result" [level=4] [ref=e194]: Result
+              - paragraph [ref=e196]: Saved 70% on content creation costs while accessing expert-level training materials
+      - generic [ref=e198] [cursor=pointer]:
+        - generic [ref=e199]: Join 500+ growing teams
+        - img [ref=e200]
+    - generic [ref=e203]:
+      - generic [ref=e204]:
+        - generic [ref=e205]: FAQ
+        - heading "FAQs" [level=2] [ref=e207]
+        - paragraph [ref=e208]: Everything you need to know about MerjjFlow's content platform for companies and creators
+      - generic [ref=e209]:
+        - img "MerjjFlow content creation dashboard showing AI tools, content management interface, and analytics features" [ref=e212]
+        - generic [ref=e216]:
+          - generic [ref=e217]:
+            - button "What makes MerjjFlow different from other content platforms?" [ref=e218] [cursor=pointer]:
+              - generic [ref=e219]: What makes MerjjFlow different from other content platforms?
+              - img [ref=e220]
+            - paragraph [ref=e225]: MerjjFlow is specifically designed for companies to create and manage content for their employees, and for content creators to build and sell content to organizations. We provide a complete ecosystem with content creation tools, employee distribution, and a marketplace for buying/selling content.
+          - generic [ref=e226]:
+            - button "How does the content marketplace work?" [ref=e227] [cursor=pointer]:
+              - generic [ref=e228]: How does the content marketplace work?
+              - img [ref=e229]
+            - paragraph [ref=e233]: Content creators can build and publish content that companies can purchase and use for their employees. Companies can browse the marketplace, purchase relevant content, and distribute it to their workforce. It's a win-win for both creators and organizations.
+          - generic [ref=e234]:
+            - button "What content formats does MerjjFlow support?" [ref=e235] [cursor=pointer]:
+              - generic [ref=e236]: What content formats does MerjjFlow support?
+              - img [ref=e237]
+            - paragraph [ref=e241]: MerjjFlow supports articles, videos, audio content, and social media feeds. You can create, edit, and manage all these formats in one place, with tools specifically designed for each content type and seamless distribution to employees.
+          - generic [ref=e242]:
+            - button "Can companies create their own content and also purchase from creators?" [ref=e243] [cursor=pointer]:
+              - generic [ref=e244]: Can companies create their own content and also purchase from creators?
+              - img [ref=e245]
+            - paragraph [ref=e249]: Absolutely! Companies can create their own internal content for employees and also purchase additional content from the marketplace. This gives you the flexibility to have both custom content and professional content from experts.
+    - generic [ref=e255]:
+      - generic [ref=e256]:
+        - generic [ref=e257]: Join Today
+        - heading "Ready to transform your content strategy?" [level=2] [ref=e259]
+        - button "Start Creating Today" [ref=e261] [cursor=pointer]:
+          - generic [ref=e262]: Start Creating Today
+          - img
+      - generic [ref=e264]:
+        - img "MerjjFlow content creation dashboard showing AI-powered tools, content management interface, and analytics dashboard" [ref=e265]
+        - generic [ref=e270]: For Companies
+        - generic [ref=e274]: For Creators
+        - generic [ref=e278]: Content Marketplace
+    - contentinfo [ref=e281]:
+      - generic [ref=e282]:
+        - generic [ref=e283]:
+          - generic [ref=e284]:
+            - generic [ref=e285]:
+              - generic [ref=e287]: MF
+              - generic [ref=e288]: MerjjFlow
+            - paragraph [ref=e289]: MerjjFlow empowers companies to create and manage content for their employees, and content creators to build and sell content to organizations through our comprehensive platform and marketplace.
+            - generic [ref=e290]:
+              - link [ref=e291] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e292]
+              - link [ref=e294] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e295]
+              - link [ref=e297] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e298]
+              - link [ref=e300] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e301]
+          - generic [ref=e303]:
+            - heading "Product" [level=3] [ref=e304]
+            - list [ref=e305]:
+              - listitem [ref=e306]:
+                - link "Features" [ref=e307] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e308]:
+                - link "Pricing" [ref=e309] [cursor=pointer]:
+                  - /url: /pricing
+              - listitem [ref=e310]:
+                - link "Marketplace" [ref=e311] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e312]:
+                - link "Analytics" [ref=e313] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e314]:
+            - heading "Resources" [level=3] [ref=e315]
+            - list [ref=e316]:
+              - listitem [ref=e317]:
+                - link "HR Library" [ref=e318] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e319]:
+                - link "Expert Guides" [ref=e320] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e321]:
+                - link "Community" [ref=e322] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e323]:
+                - link "Support" [ref=e324] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e325]:
+            - heading "Company" [level=3] [ref=e326]
+            - list [ref=e327]:
+              - listitem [ref=e328]:
+                - link "About" [ref=e329] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e330]:
+                - link "Careers" [ref=e331] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e332]:
+                - link "Contact" [ref=e333] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e334]:
+                - link "Partners" [ref=e335] [cursor=pointer]:
+                  - /url: "#"
+        - generic [ref=e336]:
+          - paragraph [ref=e337]: © 2025 HR Hub. All rights reserved.
+          - generic [ref=e338]:
+            - link "Privacy Policy" [ref=e339] [cursor=pointer]:
+              - /url: "#"
+            - link "Terms of Service" [ref=e340] [cursor=pointer]:
+              - /url: "#"
+            - link "Cookie Settings" [ref=e341] [cursor=pointer]:
+              - /url: "#"
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e342]
+```

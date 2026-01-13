@@ -155,26 +155,39 @@ class DatabaseReporter implements Reporter {
 
   private async initializeTestRun() {
     try {
-      const runId = randomUUID();
+      // Use run ID from environment if set (when called from executor)
+      // Otherwise generate a new one
+      const runId = process.env.TEST_RUN_ID || randomUUID();
       const environment = process.env.TEST_ENV || 'local';
       
-      const testRun = await db.createTestRun({
-        suite_id: null,
-        status: 'running',
-        environment,
-        started_at: new Date().toISOString(),
-        completed_at: null,
-        duration: null,
-        total_tests: 0,
-        passed_tests: 0,
-        failed_tests: 0,
-        skipped_tests: 0,
-        created_by: null,
-      });
+      // Only create test run if it doesn't exist (when runId is from env, it's already created)
+      let testRun;
+      if (process.env.TEST_RUN_ID) {
+        // Run was already created by executor, just fetch it
+        testRun = await db.getTestRun(runId);
+        if (!testRun) {
+          throw new Error(`Test run ${runId} not found`);
+        }
+      } else {
+        // Create new test run
+        testRun = await db.createTestRun({
+          suite_id: null,
+          status: 'running',
+          environment,
+          started_at: new Date().toISOString(),
+          completed_at: null,
+          duration: null,
+          total_tests: 0,
+          passed_tests: 0,
+          failed_tests: 0,
+          skipped_tests: 0,
+          created_by: null,
+        });
+      }
 
       this.context = {
         runId: testRun.id,
-        suiteId: null,
+        suiteId: testRun.suite_id,
         startTime: Date.now(),
         testResults: [],
       };
