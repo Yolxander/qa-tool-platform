@@ -23,7 +23,9 @@ export default defineConfig({
   reporter: [
     ['html'],
     ['json', { outputFile: 'test-results/results.json' }],
-    ['list']
+    ['list'],
+    // Uncomment to enable database reporter (requires Supabase to be running)
+    // ['./lib/test-runner/reporter.ts']
   ],
   
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */

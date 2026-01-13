@@ -19,7 +19,7 @@ test.describe('Smoke Tests', () => {
     await page.goto(BASE_URL);
     
     // Wait for page to load
-    await page.waitForLoadState('networkidle');
+    await page.waitForLoadState('domcontentloaded');
     
     // Check that the page loaded
     const body = page.locator('body');
@@ -36,7 +36,7 @@ test.describe('Smoke Tests', () => {
 
   test('should have sign in and sign up links', async ({ page }) => {
     await page.goto(BASE_URL);
-    await page.waitForLoadState('networkidle');
+    await page.waitForLoadState('domcontentloaded');
     
     // Look for sign in and sign up links (found via MCP server inspection)
     const signInLink = page.getByRole('link', { name: 'Sign in' });

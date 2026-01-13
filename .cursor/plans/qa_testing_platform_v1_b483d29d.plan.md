@@ -25,7 +25,7 @@ todos:
     status: pending
   - id: phase1-reporter
     content: Build custom Playwright reporter to store results in database
-    status: pending
+    status: completed
   - id: phase2-runner
     content: Create test runner service to execute Playwright tests programmatically
     status: pending
